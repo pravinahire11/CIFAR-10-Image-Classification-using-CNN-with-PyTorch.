@@ -72,59 +72,9 @@ CIFAR10_CNN_Image_Classification/
 ├── CNN_for_CIFAR10.ipynb   # Data loading, model building, training and evaluation
 ├── README.md               # Project documentation
 ├── requirements.txt        # Python dependencies
-└── .gitignore              # Files and folders excluded from Git
+             
 ```
 
-## How to Run
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/<your-username>/<repository-name>.git
-cd <repository-name>
-```
-
-### 2. (Recommended) Create and activate a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-macOS/Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the notebook
-
-Start Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-Open `CNN_for_CIFAR10.ipynb` and run the cells in order. The CIFAR-10 dataset will be downloaded automatically.
-
-## Future Improvements
-
-- Add data augmentation to improve generalization.
-- Experiment with learning-rate scheduling and other optimizers.
-- Add a confusion matrix and per-class precision, recall, and F1-score.
-- Visualize sample predictions and misclassified images.
-- Compare the CNN with deeper architectures such as ResNet.
 
 ## Author
 
